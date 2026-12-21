@@ -9,10 +9,11 @@
   "source": "https://www.prnewswire.co.uk/news-releases/joyclubcom-satisfies-uks-deepest-desires-with-national-market-entry-301666537.html",
   "title_en": "JOYclub",
   "title_pl": "JOYclub",
-  "evidence_status": "VERIFIED",
+  "evidence_status": "PARTIAL",
   "publication_status": "PUBLISHED",
   "created_at": "2026-12-21",
-  "verified_at": "2026-12-21"
+  "verified_at": "2026-12-21",
+  "source_published_at": null
  },
  {
   "category": "platforms",
@@ -27,7 +28,8 @@
   "evidence_status": "UNVERIFIED",
   "publication_status": "PUBLISHED",
   "created_at": "2026-12-21",
-  "verified_at": null
+  "verified_at": null,
+  "source_published_at": null
  },
  {
   "category": "platforms",
@@ -39,10 +41,11 @@
   "source": "https://spiceradar.com/en/reviews/kasidie/",
   "title_en": "Kasidie",
   "title_pl": "Kasidie",
-  "evidence_status": "VERIFIED",
+  "evidence_status": "PARTIAL",
   "publication_status": "PUBLISHED",
   "created_at": "2026-12-21",
-  "verified_at": "2026-12-21"
+  "verified_at": "2026-12-21",
+  "source_published_at": null
  },
  {
   "category": "platforms",
@@ -54,9 +57,10 @@
   "source": "https://en.wikipedia.org/wiki/FetLife",
   "title_en": "FetLife",
   "title_pl": "FetLife",
-  "evidence_status": "VERIFIED",
+  "evidence_status": "PARTIAL",
   "publication_status": "PUBLISHED",
   "created_at": "2026-12-21",
-  "verified_at": "2026-12-21"
+  "verified_at": "2026-12-21",
+  "source_published_at": null
  }
 ]

@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SWINGERS INTELLIGENCE™ — GLOBAL ADULT INTELLIGENCE NETWORK</title>
 <meta name="description" content="Niezależny portal informacyjno-analityczny rynku swingerskiego i branży 18+.">
-<link rel="icon" href="assets/images/logo/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/logo/logo.png" type="image/png">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header>
   <a class="brand" href="#/">
-    <img src="assets/images/logo/logo.svg" alt="SWINGERS INTELLIGENCE™" width="54" height="54">
+    <img src="assets/images/logo/logo.png" alt="SWINGERS INTELLIGENCE™" width="54" height="54">
     <span><strong>SWINGERS <em>INTELLIGENCE™</em></strong><small>GLOBAL ADULT INTELLIGENCE NETWORK · 18+</small></span>
   </a>
-  <button id="menuBtn" aria-label="Menu">☰</button>
-  <nav id="nav"></nav>
-  <div class="lang"><button data-lang="pl">PL</button><button data-lang="en">EN</button></div>
+  <button id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Nawigacja główna"></nav>
+  <div class="lang" role="group" aria-label="Język / Language"><button data-lang="pl">PL</button><button data-lang="en">EN</button></div>
 </header>
 <main id="app"></main>
 <footer>
@@ -29,6 +29,7 @@
     <a href="#/contact" data-i18n="contact">Kontakt</a>
   </p>
 </footer>
+<script src="assets/js/logo-data.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

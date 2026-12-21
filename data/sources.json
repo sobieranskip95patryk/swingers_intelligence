@@ -9,10 +9,11 @@
   "source": "https://www.prnewswire.co.uk/news-releases/joyclubcom-satisfies-uks-deepest-desires-with-national-market-entry-301666537.html",
   "title_en": "PR Newswire: JOYclub enters the UK market",
   "title_pl": "PR Newswire: JOYclub wchodzi na rynek brytyjski",
-  "evidence_status": "VERIFIED",
+  "evidence_status": "PARTIAL",
   "publication_status": "PUBLISHED",
   "created_at": "2026-12-21",
-  "verified_at": "2026-12-21"
+  "verified_at": "2026-12-21",
+  "source_published_at": null
  },
  {
   "category": "sources",
@@ -26,8 +27,9 @@
   "title_pl": "Archives of Sexual Behavior 2025: swingersi w Niemczech",
   "evidence_status": "VERIFIED",
   "publication_status": "PUBLISHED",
-  "created_at": "2025-01-01",
-  "verified_at": "2025-01-01"
+  "created_at": "2026-12-21",
+  "verified_at": "2026-12-21",
+  "source_published_at": "2025"
  },
  {
   "category": "sources",
@@ -39,9 +41,10 @@
   "source": "https://en.wikipedia.org/wiki/FetLife",
   "title_en": "Wikipedia: FetLife",
   "title_pl": "Wikipedia: FetLife",
-  "evidence_status": "VERIFIED",
+  "evidence_status": "PARTIAL",
   "publication_status": "PUBLISHED",
   "created_at": "2026-12-21",
-  "verified_at": "2026-12-21"
+  "verified_at": "2026-12-21",
+  "source_published_at": null
  }
 ]

@@ -12,12 +12,13 @@
   "evidence_status": "VERIFIED",
   "publication_status": "PUBLISHED",
   "created_at": "2026-12-21",
-  "verified_at": "2026-12-21"
+  "verified_at": "2026-12-21",
+  "source_published_at": null
  },
  {
   "category": "world-news",
   "country": "DE",
-  "date": "2025-01-01",
+  "date": "2025",
   "description_en": "In 2025 Archives of Sexual Behavior published a study of sociodemography and event preferences of swingers in Germany based on anonymized JOYclub platform data.",
   "description_pl": "Archives of Sexual Behavior opublikowało w 2025 roku badanie socjodemografii i preferencji wydarzeń swingersów w Niemczech na podstawie zanonimizowanych danych platformy JOYclub.",
   "id": "NEW-002",
@@ -26,7 +27,8 @@
   "title_pl": "Badanie naukowe sceny swingerskiej w Niemczech",
   "evidence_status": "VERIFIED",
   "publication_status": "PUBLISHED",
-  "created_at": "2025-01-01",
-  "verified_at": "2025-01-01"
+  "created_at": "2026-12-21",
+  "verified_at": "2026-12-21",
+  "source_published_at": "2025"
  }
 ]
