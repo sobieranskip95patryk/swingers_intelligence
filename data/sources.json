@@ -1,0 +1,47 @@
+[
+ {
+  "category": "sources",
+  "country": "UK",
+  "date": "2026-12-21",
+  "description_en": "Official release about the JOYclub platform, its history and verification features.",
+  "description_pl": "Oficjalny komunikat o platformie JOYclub, jej historii i funkcjach weryfikacji.",
+  "id": "SRC-001",
+  "source": "https://www.prnewswire.co.uk/news-releases/joyclubcom-satisfies-uks-deepest-desires-with-national-market-entry-301666537.html",
+  "title_en": "PR Newswire: JOYclub enters the UK market",
+  "title_pl": "PR Newswire: JOYclub wchodzi na rynek brytyjski",
+  "evidence_status": "VERIFIED",
+  "publication_status": "PUBLISHED",
+  "created_at": "2026-12-21",
+  "verified_at": "2026-12-21"
+ },
+ {
+  "category": "sources",
+  "country": "DE",
+  "date": "2025-01-01",
+  "description_en": "Peer-reviewed scientific study based on anonymized JOYclub data.",
+  "description_pl": "Recenzowane badanie naukowe oparte na zanonimizowanych danych JOYclub.",
+  "id": "SRC-002",
+  "source": "https://link.springer.com/article/10.1007/s10508-025-03198-z",
+  "title_en": "Archives of Sexual Behavior 2025: swingers in Germany",
+  "title_pl": "Archives of Sexual Behavior 2025: swingersi w Niemczech",
+  "evidence_status": "VERIFIED",
+  "publication_status": "PUBLISHED",
+  "created_at": "2025-01-01",
+  "verified_at": "2025-01-01"
+ },
+ {
+  "category": "sources",
+  "country": "CA",
+  "date": "2026-12-21",
+  "description_en": "Encyclopedia entry on the history and features of FetLife.",
+  "description_pl": "Hasło encyklopedyczne o historii i funkcjach FetLife.",
+  "id": "SRC-003",
+  "source": "https://en.wikipedia.org/wiki/FetLife",
+  "title_en": "Wikipedia: FetLife",
+  "title_pl": "Wikipedia: FetLife",
+  "evidence_status": "VERIFIED",
+  "publication_status": "PUBLISHED",
+  "created_at": "2026-12-21",
+  "verified_at": "2026-12-21"
+ }
+]
