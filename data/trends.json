@@ -1,0 +1,34 @@
+[
+ {
+  "category": "market-trends",
+  "country": "świat",
+  "date": "2026-12-21",
+  "description_en": "Editorial inference: the market is shifting from classified portals toward closed communities with verification, groups and events. This is an interpretation, not a statistic.",
+  "description_pl": "Wniosek redakcyjny: rynek przesuwa się od portali ogłoszeniowych ku zamkniętym społecznościom z weryfikacją, grupami i wydarzeniami. To interpretacja, nie statystyka.",
+  "id": "TRD-001",
+  "source": "https://spiceradar.com/en/reviews/kasidie/",
+  "title_en": "Communities instead of classifieds",
+  "title_pl": "Społeczności zamiast ogłoszeń",
+  "evidence_status": "INFERENCE",
+  "publication_status": "PUBLISHED",
+  "created_at": "2026-12-21",
+  "verified_at": null,
+  "source_published_at": null
+ },
+ {
+  "category": "market-trends",
+  "country": "PL / świat",
+  "date": "2026-12-21",
+  "description_en": "Editorial inference: guides on consent, privacy and safety are becoming the main value of portals, because profiles alone do not build trust.",
+  "description_pl": "Wniosek redakcyjny: poradniki o zgodzie, prywatności i bezpieczeństwie stają się główną wartością portali, bo same profile nie budują zaufania.",
+  "id": "TRD-002",
+  "source": "https://open.spotify.com/show/033Lt1keFyRM0PAnQZrSXP",
+  "title_en": "Knowledge and safety as value",
+  "title_pl": "Wiedza i bezpieczeństwo jako wartość",
+  "evidence_status": "INFERENCE",
+  "publication_status": "PUBLISHED",
+  "created_at": "2026-12-21",
+  "verified_at": null,
+  "source_published_at": null
+ }
+]

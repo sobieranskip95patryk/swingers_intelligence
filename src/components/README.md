@@ -1,0 +1,1 @@
+# components: karty, nawigacja, filtry

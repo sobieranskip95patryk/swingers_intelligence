@@ -1,0 +1,3 @@
+# ROADMAP
+
+FOUNDATION 001 → PORTAL 002 → INTELLIGENCE 003 → COMMUNITY 004. Bez scalania bez walidacji.
